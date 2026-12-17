@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WOWO Public Tokenomics — $WOWO</title>
+<meta name="description" content="Official public tokenomics for WOWO ($WOWO): 1 billion fixed supply on RGB, 90% fair launch and liquidity, 5% community, 3% marketing, 2% team locked and vested, 0% tax.">
+<meta property="og:title" content="WOWO Public Tokenomics">
+<meta property="og:description" content="1B fixed supply. 90% fair launch & liquidity. 0% tax. Built for RGB on Bitcoin.">
+<meta property="og:image" content="https://wowocoin.cc.cd/wowo-logo.webp">
+<meta property="og:url" content="https://wowocoin.cc.cd/tokenomics.html">
+<link rel="icon" href="wowo-logo.webp">
+<style>
+:root{--orange:#ff9f1c;--gold:#ffd166;--blue:#38bdf8;--purple:#a78bfa;--muted:#b9cdf0;--line:#ffffff22}
+*{box-sizing:border-box}body{margin:0;color:#fff;font-family:Inter,ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(circle at 12% 0,#1d4ed866,transparent 34%),radial-gradient(circle at 88% 12%,#ff7a003d,transparent 31%),linear-gradient(180deg,#07142f,#030817 55%,#01030a);min-height:100vh}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:950;letter-spacing:.14em}.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}.back{padding:12px 18px;border:1px solid var(--line);border-radius:999px;background:#ffffff0d;font-weight:850}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:48px 0 64px}.eyebrow{display:inline-block;padding:10px 16px;border:1px solid #ffb34077;border-radius:999px;background:#ff9f1c16;color:#ffd27a;font-size:13px;font-weight:900;letter-spacing:.1em}
+h1{font-size:clamp(54px,8vw,96px);line-height:.95;letter-spacing:-.045em;margin:22px 0 16px}h1 span{background:linear-gradient(90deg,var(--gold),var(--orange),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);font-size:20px;line-height:1.72;max-width:680px}
+.logo{width:100%;border-radius:40px;border:1px solid #ffffff30;box-shadow:0 36px 95px #000b;animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-12px)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:70px}.stat,.panel,.alloc{background:linear-gradient(145deg,#ffffff13,#ffffff07);border:1px solid var(--line);border-radius:26px;backdrop-filter:blur(14px)}.stat{padding:24px}.stat span{display:block;color:var(--muted);font-size:13px;font-weight:850;letter-spacing:.09em;text-transform:uppercase}.stat b{display:block;font-size:29px;margin-top:8px}
+section{padding:36px 0}.kicker{color:var(--gold);font-size:13px;font-weight:950;letter-spacing:.16em;text-transform:uppercase}h2{font-size:clamp(38px,5vw,60px);line-height:1.03;letter-spacing:-.035em;margin:13px 0 16px}.section-lead{max-width:820px;color:var(--muted);font-size:19px;line-height:1.72}
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:22px;margin-top:34px}.panel{padding:34px}.donut-wrap{display:grid;justify-items:center;gap:28px}.donut{width:min(320px,78vw);aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--orange) 0 90%,var(--blue) 90% 95%,var(--gold) 95% 98%,var(--purple) 98% 100%);display:grid;place-items:center;box-shadow:0 28px 75px #0009}.donut:before{content:"";grid-area:1/1;width:58%;aspect-ratio:1;border-radius:50%;background:#0a1836;border:1px solid var(--line)}.donut b{grid-area:1/1;z-index:1;text-align:center;font-size:34px}.donut small{display:block;color:var(--muted);font-size:12px;letter-spacing:.12em}
+.legend{display:grid;gap:14px;width:100%}.legend div{display:flex;align-items:center;gap:12px;color:var(--muted)}.legend i{width:15px;height:15px;border-radius:4px}.legend b{margin-left:auto;color:#fff}
+.allocs{display:grid;gap:16px}.alloc{padding:25px}.alloc-head{display:flex;justify-content:space-between;gap:20px;align-items:start}.alloc h3{margin:0;font-size:23px}.pct{font-size:34px;font-weight:950}.amount{color:#fff;font-weight:900;margin-top:5px}.alloc p{color:var(--muted);line-height:1.68;margin-bottom:0}.bar{height:11px;border-radius:999px;background:#ffffff14;overflow:hidden;margin-top:18px}.bar i{display:block;height:100%;border-radius:999px}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.rule{padding:27px;border:1px solid var(--line);border-radius:26px;background:#ffffff0b}.rule .icon{font-size:34px}.rule h3{font-size:22px}.rule p{color:var(--muted);line-height:1.68}
+.table-wrap{overflow-x:auto;margin-top:32px;border:1px solid var(--line);border-radius:26px;background:#ffffff09}table{width:100%;border-collapse:collapse;min-width:760px}th,td{padding:19px 22px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--gold);font-size:13px;letter-spacing:.09em;text-transform:uppercase}td{color:var(--muted)}td:first-child{color:#fff;font-weight:850}tr:last-child td{border-bottom:0}
+.final{text-align:center;margin:72px 0 34px;padding:58px 28px;border:1px solid #ffb34055;border-radius:38px;background:radial-gradient(circle at 50% 0,#ff9f1c42,transparent 55%),#ffffff0c}.final p{color:var(--muted);font-size:19px}.btn{display:inline-block;padding:16px 24px;border-radius:999px;background:linear-gradient(135deg,var(--gold),var(--orange));color:#241100;font-weight:950}
+footer{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;padding:30px 0 44px;border-top:1px solid var(--line);color:#8fa8cc;font-size:14px;line-height:1.65}
+@media(max-width:900px){.hero,.split{grid-template-columns:1fr}.stats,.rules{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){.wrap{width:calc(100% - 28px)}.stats,.rules{grid-template-columns:1fr}.back{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+<a class="brand" href="./"><img src="wowo-logo.webp" alt="WOWO logo">WOWO</a>
+<a class="back" href="./">← Back to Website</a>
+</nav>
+
+<header class="hero">
+<div>
+<span class="eyebrow">OFFICIAL PUBLIC TOKENOMICS</span>
+<h1>Built in public.<br><span>Simple by design.</span></h1>
+<p class="lead">WOWO has a fixed supply of 1,000,000,000 tokens on RGB. The planned distribution puts 90% toward fair launch and liquidity, with transparent allocations for community, marketing, and a small locked team reserve.</p>
+</div>
+<img class="logo" src="wowo-logo.webp" alt="WOWO orange cat mascot">
+</header>
+
+<div class="stats">
+<div class="stat"><span>Total Supply</span><b>1,000,000,000</b></div>
+<div class="stat"><span>Fair Launch</span><b>90%</b></div>
+<div class="stat"><span>Buy / Sell Tax</span><b>0% / 0%</b></div>
+<div class="stat"><span>Network</span><b>RGB / Bitcoin</b></div>
+</div>
+
+<section>
+<div class="kicker">Allocation</div>
+<h2>Where every WOWO goes.</h2>
+<p class="section-lead">No hidden categories. No complicated supply maze. Four allocations, published before launch.</p>
+
+<div class="split">
+<div class="panel">
+<div class="donut-wrap">
+<div class="donut"><b>1B<small>TOTAL SUPPLY</small></b></div>
+<div class="legend">
+<div><i style="background:var(--orange)"></i>Fair Launch & Liquidity<b>90%</b></div>
+<div><i style="background:var(--blue)"></i>Community & Rewards<b>5%</b></div>
+<div><i style="background:var(--gold)"></i>Marketing<b>3%</b></div>
+<div><i style="background:var(--purple)"></i>Team, Locked & Vested<b>2%</b></div>
+</div>
+</div>
+</div>
+
+<div class="allocs">
+<article class="alloc"><div class="alloc-head"><div><h3>Fair Launch & Liquidity</h3><div class="amount">900,000,000 WOWO</div></div><div class="pct" style="color:var(--orange)">90%</div></div><p>Reserved for public launch access and liquidity formation through the official launch route announced before trading begins.</p><div class="bar"><i style="width:90%;background:var(--orange)"></i></div></article>
+<article class="alloc"><div class="alloc-head"><div><h3>Community & Rewards</h3><div class="amount">50,000,000 WOWO</div></div><div class="pct" style="color:var(--blue)">5%</div></div><p>For meme contests, creator campaigns, community events, and rewards that help WOWO grow in public.</p><div class="bar"><i style="width:5%;background:var(--blue)"></i></div></article>
+<article class="alloc"><div class="alloc-head"><div><h3>Marketing</h3><div class="amount">30,000,000 WOWO</div></div><div class="pct" style="color:var(--gold)">3%</div></div><p>For brand campaigns, content production, partnerships, listings support, and ecosystem visibility.</p><div class="bar"><i style="width:3%;background:var(--gold)"></i></div></article>
+<article class="alloc"><div class="alloc-head"><div><h3>Team, Locked & Vested</h3><div class="amount">20,000,000 WOWO</div></div><div class="pct" style="color:var(--purple)">2%</div></div><p>A small long-term reserve for the people building WOWO, planned to remain locked and release gradually.</p><div class="bar"><i style="width:2%;background:var(--purple)"></i></div></article>
+</div>
+</div>
+</section>
+
+<section>
+<div class="kicker">Public Rules</div>
+<h2>Transparency before launch.</h2>
+<div class="rules">
+<article class="rule"><div class="icon">🔒</div><h3>Fixed Supply</h3><p>WOWO uses the RGB NIA schema with a fixed supply of 1 billion and precision 0.</p></article>
+<article class="rule"><div class="icon">👀</div><h3>Public Verification</h3><p>The official Asset ID, allocation wallets, lock details, and liquidity route will be published before launch.</p></article>
+<article class="rule"><div class="icon">⚡</div><h3>Zero Tax</h3><p>The planned model has no buy tax and no sell tax.</p></article>
+</div>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Allocation</th><th>Percentage</th><th>Amount</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Fair Launch & Liquidity</td><td>90%</td><td>900,000,000</td><td>Public access and liquidity</td></tr>
+<tr><td>Community & Rewards</td><td>5%</td><td>50,000,000</td><td>Contests, creators, events</td></tr>
+<tr><td>Marketing</td><td>3%</td><td>30,000,000</td><td>Campaigns and visibility</td></tr>
+<tr><td>Team, Locked & Vested</td><td>2%</td><td>20,000,000</td><td>Long-term builder reserve</td></tr>
+<tr><td>Total</td><td>100%</td><td>1,000,000,000</td><td>Fixed supply</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="final">
+<h2>One billion WOWO.<br>One orange cat.</h2>
+<p>Official updates and the verified Asset ID will be published on wowocoin.cc.cd.</p>
+<a class="btn" href="./">Back to WOWO</a>
+</section>
+
+<footer>
+<div><b style="color:#fff">WOWO ($WOWO)</b><br>Official public tokenomics<br>wowocoin.cc.cd</div>
+<div style="max-width:680px">Disclaimer: WOWO is a meme coin for entertainment and community fun, not an investment. Tokenomics shown here are the planned public model; final wallet, lock, liquidity, and Asset ID details must be verified from official announcements before launch. Crypto assets are highly risky and may lose all value.</div>
+</footer>
+</div>
+</body>
+</html>
