@@ -4,82 +4,112 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WOWO ($WOWO) — The Orange Cat of Bitcoin</title>
-<meta name="description" content="WOWO is an orange-cat meme coin built for RGB on Bitcoin: fixed supply, community first, and made for memes.">
-<meta property="og:title" content="WOWO ($WOWO)">
-<meta property="og:description" content="The orange cat is coming to RGB on Bitcoin. Fixed supply. Community first. Memes forever.">
+<meta name="description" content="WOWO is a community-first orange-cat meme coin built for RGB on Bitcoin. Fixed supply, zero tax, and a brand made to travel.">
+<meta property="og:title" content="WOWO ($WOWO) — The Orange Cat of Bitcoin">
+<meta property="og:description" content="Fixed supply. Zero tax. Community first. WOWO is coming to RGB on Bitcoin.">
 <meta property="og:image" content="https://wowocoin.cc.cd/wowo-logo.webp">
 <meta property="og:url" content="https://wowocoin.cc.cd/">
 <link rel="icon" href="wowo-logo.webp">
 <style>
-:root{--orange:#ff9f1c;--gold:#ffd166;--blue:#38bdf8;--ink:#06142e;--muted:#bfd3f2;--line:#ffffff24;--card:#ffffff10}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff;background:radial-gradient(circle at 15% 0,#1d4ed8 0,transparent 34%),radial-gradient(circle at 90% 12%,#7c2d12 0,transparent 30%),linear-gradient(180deg,#07142f,#030817 58%,#02040d);overflow-x:hidden}
-a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
-nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:950;letter-spacing:.12em}.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
-.links{display:flex;gap:26px;color:var(--muted);font-weight:700}.links a:hover{color:#fff}.nav-cta{padding:11px 18px;border-radius:999px;background:var(--orange);color:#201000;font-weight:900}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;padding:58px 0 76px}.eyebrow{display:inline-flex;gap:9px;align-items:center;padding:9px 15px;border:1px solid #ffb34088;border-radius:999px;background:#ff9f1c18;color:#ffd27a;font-weight:850;letter-spacing:.08em;font-size:13px}.dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 18px #4ade80}
-h1{font-size:clamp(76px,11vw,138px);line-height:.86;margin:24px 0 12px;color:var(--orange);text-shadow:0 7px 0 #7a2d00,0 24px 55px #0009;letter-spacing:-.04em}.tagline{font-size:clamp(28px,4.4vw,48px);font-weight:950;line-height:1.05;color:#e0f2fe}.tagline span{color:var(--blue)}
-.lead{max-width:640px;color:var(--muted);font-size:20px;line-height:1.7}.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}.btn{padding:15px 23px;border-radius:999px;font-weight:950}.primary{background:linear-gradient(135deg,var(--gold),var(--orange));color:#241100;box-shadow:0 14px 36px #ff9f1c45}.secondary{border:1px solid var(--line);background:#ffffff0d;color:#fff}
-.proof{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;color:#dbeafe;font-weight:750}.proof span{padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:#ffffff0a}
-.logo-wrap{position:relative}.logo{width:100%;display:block;border-radius:38px;box-shadow:0 34px 90px #000b;border:1px solid #ffffff30}.float{position:absolute;left:-24px;bottom:28px;padding:16px 20px;border-radius:20px;background:#07142fe8;border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:0 20px 50px #0008}.float b{display:block;color:var(--gold);font-size:24px}.float small{color:var(--muted)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 76px}.stat,.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;backdrop-filter:blur(12px)}.stat b{display:block;font-size:28px;color:#fff}.stat span,.card p{color:var(--muted);line-height:1.6}.stat span{font-size:14px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
-section{padding:34px 0}.kicker{color:var(--gold);font-weight:950;letter-spacing:.14em;text-transform:uppercase;font-size:13px}h2{font-size:clamp(36px,5vw,58px);line-height:1.05;margin:12px 0 16px}.section-lead{max-width:760px;color:var(--muted);font-size:19px;line-height:1.7}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.icon{font-size:34px}.card h3{font-size:22px;margin:14px 0 8px}.card p{margin:0}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}.panel{background:linear-gradient(145deg,#ffffff14,#ffffff07);border:1px solid var(--line);border-radius:30px;padding:32px}.panel p{color:var(--muted);line-height:1.75;font-size:18px}.rows{display:grid;gap:0;margin-top:20px}.row{display:flex;justify-content:space-between;gap:24px;padding:16px 0;border-bottom:1px solid var(--line)}.row span{color:var(--muted)}.row b{text-align:right}.soon{color:#86efac}
-.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}.step{position:relative;padding:26px;border-radius:24px;background:#ffffff0d;border:1px solid var(--line)}.step em{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--orange);color:#241100;font-weight:950;font-style:normal}.step h3{margin:18px 0 8px}.step p{color:var(--muted);line-height:1.6;margin:0}
-.faq{display:grid;gap:14px;margin-top:28px}details{background:#ffffff0d;border:1px solid var(--line);border-radius:20px;padding:20px 24px}summary{cursor:pointer;font-weight:900;font-size:18px}details p{color:var(--muted);line-height:1.7}
-.final{text-align:center;margin:70px 0 30px;padding:58px 28px;border-radius:36px;background:radial-gradient(circle at top,#ff9f1c33,transparent 55%),#ffffff0d;border:1px solid #ffb34055}.final h2{margin-top:0}.final p{color:var(--muted);font-size:19px}
-footer{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:28px 0 42px;color:#8fa8cc;border-top:1px solid var(--line);font-size:14px;line-height:1.6}
-@media(max-width:860px){.links{display:none}.hero,.split{grid-template-columns:1fr}.stats,.grid,.roadmap{grid-template-columns:1fr 1fr}.hero{padding-top:34px}.float{left:16px}}
-@media(max-width:560px){.stats,.grid,.roadmap{grid-template-columns:1fr}.wrap{width:calc(100% - 28px)}nav{padding:16px 0}.nav-cta{display:none}.lead{font-size:18px}}
+:root{--bg:#030817;--navy:#07142f;--orange:#ff9f1c;--gold:#ffd166;--blue:#38bdf8;--green:#4ade80;--muted:#b9cdf0;--line:#ffffff22;--glass:#ffffff0e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:hidden;color:#fff;background:var(--bg);font-family:Inter,ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(circle at 12% 8%,#1d4ed866,transparent 34%),radial-gradient(circle at 88% 18%,#ff7a003d,transparent 31%),radial-gradient(circle at 55% 88%,#0ea5e92b,transparent 36%),linear-gradient(180deg,#07142f,#030817 52%,#01030a)}
+#stars{position:fixed;inset:0;z-index:-2;opacity:.75;pointer-events:none}.orb{position:fixed;z-index:-1;border-radius:50%;filter:blur(2px);opacity:.5;animation:drift 11s ease-in-out infinite alternate}.orb.one{width:190px;height:190px;left:-70px;top:34%;background:radial-gradient(circle,#38bdf866,transparent 68%)}.orb.two{width:250px;height:250px;right:-90px;top:58%;background:radial-gradient(circle,#ff9f1c66,transparent 68%);animation-delay:-5s}
+@keyframes drift{to{transform:translateY(-42px) translateX(24px) scale(1.08)}}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;z-index:50;background:linear-gradient(90deg,var(--gold),var(--orange),var(--blue))}
+nav{position:sticky;top:14px;z-index:40;display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding:12px 14px 12px 18px;border:1px solid var(--line);border-radius:999px;background:#07142fb8;backdrop-filter:blur(18px);box-shadow:0 18px 50px #0006}
+.brand{display:flex;align-items:center;gap:12px;font-weight:950;letter-spacing:.14em}.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}.brand small{display:block;color:var(--muted);letter-spacing:.05em;font-size:10px}
+.links{display:flex;gap:27px;color:var(--muted);font-weight:750}.links a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;font-weight:950;transition:.25s}.nav-cta{padding:12px 19px;background:linear-gradient(135deg,var(--gold),var(--orange));color:#241100}.nav-cta:hover,.btn:hover{transform:translateY(-3px)}
+.hero{display:grid;grid-template-columns:1.03fr .97fr;gap:56px;align-items:center;padding:78px 0 66px}.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid #ffb34077;border-radius:999px;background:#ff9f1c16;color:#ffd27a;font-size:13px;font-weight:900;letter-spacing:.09em}.pulse{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 #4ade8066;animation:pulse 1.8s infinite}@keyframes pulse{70%{box-shadow:0 0 0 12px transparent}}
+h1{margin:24px 0 8px;font-size:clamp(82px,12vw,150px);line-height:.84;letter-spacing:-.055em;color:var(--orange);text-shadow:0 7px 0 #7a2d00,0 28px 65px #000a}.tagline{max-width:680px;font-size:clamp(32px,4.7vw,56px);line-height:1.02;font-weight:950}.tagline .gradient{background:linear-gradient(90deg,var(--gold),var(--orange),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:660px;color:var(--muted);font-size:20px;line-height:1.72}.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:31px}.btn{padding:16px 24px}.primary{background:linear-gradient(135deg,var(--gold),var(--orange));color:#241100;box-shadow:0 16px 42px #ff9f1c45}.secondary{border:1px solid var(--line);background:#ffffff0d}.proof{display:flex;flex-wrap:wrap;gap:11px;margin-top:27px}.proof span{padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:#ffffff09;color:#dbeafe;font-weight:800}
+.hero-art{position:relative;transform-style:preserve-3d;transition:transform .35s ease}.halo{position:absolute;inset:7% -3% -2%;border-radius:50%;background:radial-gradient(circle,#ff9f1c55,#38bdf822 48%,transparent 70%);filter:blur(24px);animation:halo 4s ease-in-out infinite alternate}@keyframes halo{to{transform:scale(1.07);opacity:.75}}
+.logo{position:relative;width:100%;display:block;border-radius:42px;border:1px solid #ffffff35;box-shadow:0 38px 100px #000c;animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-13px) rotate(.4deg)}}
+.badge-card{position:absolute;z-index:2;padding:15px 19px;border:1px solid var(--line);border-radius:20px;background:#07142fe8;backdrop-filter:blur(16px);box-shadow:0 22px 55px #0009}.badge-card b{display:block;color:var(--gold);font-size:23px}.badge-card small{color:var(--muted)}.supply-card{left:-28px;bottom:34px}.rgb-card{right:-18px;top:34px;text-align:right}
+.marquee{overflow:hidden;border-block:1px solid var(--line);background:#ffffff08;transform:rotate(-1deg) scale(1.02)}.marquee-track{display:flex;width:max-content;gap:42px;padding:16px 0;font-weight:950;letter-spacing:.12em;color:#ffd27a;animation:marquee 24s linear infinite}.marquee span{white-space:nowrap}@keyframes marquee{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:72px 0 20px}.stat,.card,.panel,.step,details{background:linear-gradient(145deg,#ffffff13,#ffffff07);border:1px solid var(--line);backdrop-filter:blur(14px)}.stat{border-radius:25px;padding:25px}.stat span{display:block;color:var(--muted);font-size:13px;font-weight:850;letter-spacing:.09em;text-transform:uppercase}.stat b{display:block;margin-top:8px;font-size:29px}.stat small{color:#8fa8cc}
+section{padding:74px 0 20px}.kicker{color:var(--gold);font-size:13px;font-weight:950;letter-spacing:.16em;text-transform:uppercase}h2{max-width:850px;margin:13px 0 17px;font-size:clamp(39px,5.4vw,64px);line-height:1.02;letter-spacing:-.035em}.section-lead{max-width:790px;color:var(--muted);font-size:19px;line-height:1.74}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{border-radius:27px;padding:28px;transition:.3s}.card:hover{transform:translateY(-8px);border-color:#ffb34077;box-shadow:0 26px 60px #0007}.icon{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,#ff9f1c33,#38bdf822);font-size:30px}.card h3{font-size:23px;margin:20px 0 9px}.card p,.panel p,.step p,details p{color:var(--muted);line-height:1.7}
+.split{display:grid;grid-template-columns:1.02fr .98fr;gap:22px;align-items:stretch}.panel{border-radius:32px;padding:34px}.donut-wrap{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:center;margin-top:28px}.donut{width:220px;height:220px;border-radius:50%;background:conic-gradient(var(--orange) 0 90%,var(--blue) 90% 95%,var(--gold) 95% 98%,#a78bfa 98% 100%);display:grid;place-items:center;box-shadow:0 24px 65px #0008}.donut:before{content:"";grid-area:1/1;width:132px;height:132px;border-radius:50%;background:#0a1836;border:1px solid var(--line)}.donut b{grid-area:1/1;z-index:1;text-align:center;font-size:25px}.donut small{display:block;color:var(--muted);font-size:12px;letter-spacing:.1em}
+.legend{display:grid;gap:15px}.legend div{display:flex;align-items:center;gap:12px;color:var(--muted)}.legend i{width:14px;height:14px;border-radius:4px}.legend b{margin-left:auto;color:#fff}.note{font-size:14px;color:#8fa8cc!important}
+.rows{margin-top:8px}.row{display:flex;justify-content:space-between;gap:25px;padding:17px 0;border-bottom:1px solid var(--line)}.row span{color:var(--muted)}.row b{text-align:right}.soon{color:var(--green)}.copy{width:100%;margin-top:22px;padding:15px;border:1px dashed #ffb34088;border-radius:17px;background:#ff9f1c10;color:#ffd27a;font-weight:900;cursor:pointer}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}.step{position:relative;border-radius:26px;padding:27px;overflow:hidden}.step:before{content:attr(data-n);position:absolute;right:12px;top:-22px;font-size:96px;font-weight:950;color:#ffffff09}.step em{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--orange));color:#241100;font-style:normal;font-weight:950}.step h3{margin:20px 0 8px;font-size:21px}
+.roadmap{display:grid;gap:16px;margin-top:34px}.phase{display:grid;grid-template-columns:150px 1fr auto;gap:25px;align-items:center;padding:25px 28px;border:1px solid var(--line);border-radius:25px;background:#ffffff0b}.phase b{color:var(--gold);letter-spacing:.1em}.phase h3{margin:0 0 6px;font-size:23px}.phase p{margin:0;color:var(--muted);line-height:1.6}.status{padding:8px 13px;border-radius:999px;background:#4ade8018;color:#86efac;font-weight:900;font-size:13px}.status.next{background:#38bdf818;color:#7dd3fc}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:16px;margin-top:34px}.tile{position:relative;min-height:285px;overflow:hidden;border-radius:29px;border:1px solid var(--line);background:#0a1836}.tile img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:.6s}.tile:hover img{transform:scale(1.07) rotate(1deg)}.tile div{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;padding:17px;border-radius:19px;background:#030817c9;backdrop-filter:blur(12px)}.tile b{font-size:21px}.tile p{margin:5px 0 0;color:var(--muted)}
+.faq{display:grid;gap:14px;margin-top:30px}details{border-radius:21px;padding:21px 25px}summary{cursor:pointer;font-size:18px;font-weight:900}details p{margin-bottom:0}
+.final{position:relative;overflow:hidden;text-align:center;margin:82px 0 34px;padding:68px 28px;border:1px solid #ffb34055;border-radius:40px;background:radial-gradient(circle at 50% 0,#ff9f1c42,transparent 55%),#ffffff0c}.final img{width:118px;height:118px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);box-shadow:0 22px 55px #0008}.final h2{margin-inline:auto}.final p{color:var(--muted);font-size:19px}
+footer{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;padding:30px 0 44px;border-top:1px solid var(--line);color:#8fa8cc;font-size:14px;line-height:1.65}.reveal{opacity:0;transform:translateY(28px);transition:.75s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.links{display:none}.hero,.split{grid-template-columns:1fr}.stats,.grid,.how{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.tile:first-child{grid-column:span 2}.supply-card{left:14px}.rgb-card{right:14px}.phase{grid-template-columns:1fr}.status{width:max-content}}
+@media(max-width:580px){.wrap{width:calc(100% - 28px)}nav{top:8px}.nav-cta{display:none}.hero{padding-top:48px}.stats,.grid,.how,.gallery{grid-template-columns:1fr}.tile:first-child{grid-column:auto}.donut-wrap{grid-template-columns:1fr;justify-items:center}.lead{font-size:18px}.badge-card{padding:12px 14px}.badge-card b{font-size:18px}}
 </style>
 </head>
 <body>
+<div class="progress" id="progress"></div><canvas id="stars"></canvas><div class="orb one"></div><div class="orb two"></div>
 <div class="wrap">
 <nav>
-<a class="brand" href="#"><img src="wowo-logo.webp" alt="WOWO logo">WOWO</a>
-<div class="links"><a href="#about">About</a><a href="#token">Token</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div>
-<a class="nav-cta" href="#token">View Token</a>
+<a class="brand" href="#top"><img src="wowo-logo.webp" alt="WOWO logo"><span>WOWO<small>RGB ON BITCOIN</small></span></a>
+<div class="links"><a href="#about">About</a><a href="#tokenomics">Tokenomics</a><a href="#how">How to Join</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div>
+<a class="nav-cta" href="#token">View $WOWO →</a>
 </nav>
 
-<header class="hero">
-<div>
-<span class="eyebrow"><i class="dot"></i> RGB ON BITCOIN • LAUNCHING SOON</span>
+<header class="hero" id="top">
+<div class="reveal visible">
+<span class="eyebrow"><i class="pulse"></i> LAUNCHING SOON ON RGB</span>
 <h1>WOWO</h1>
-<div class="tagline">The orange cat is coming to <span>Bitcoin.</span></div>
-<p class="lead">WOWO is a community-first meme coin built for RGB on Bitcoin. Fixed supply, a character everyone can recognize, and one simple mission: make Bitcoin culture more fun.</p>
-<div class="actions"><a class="btn primary" href="#token">Explore $WOWO</a><a class="btn secondary" href="#roadmap">See the Roadmap</a></div>
-<div class="proof"><span>✓ Fixed Supply</span><span>✓ RGB Native</span><span>✓ Community First</span></div>
+<div class="tagline">The orange cat is coming to <span class="gradient">Bitcoin.</span></div>
+<p class="lead">WOWO is a community-first meme coin built for RGB on Bitcoin. Fixed supply, zero tax, a face built for the timeline, and one mission: bring more fun to Bitcoin culture.</p>
+<div class="actions"><a class="btn primary" href="#tokenomics">Explore Tokenomics</a><a class="btn secondary" href="#how">How to Join ↓</a></div>
+<div class="proof"><span>✓ Fixed Supply</span><span>✓ Zero Tax</span><span>✓ RGB Native</span><span>✓ Community First</span></div>
 </div>
-<div class="logo-wrap"><img class="logo" src="wowo-logo.webp" alt="WOWO, the orange cat meme coin mascot"><div class="float"><b>1,000,000,000</b><small>Total fixed supply</small></div></div>
+<div class="hero-art" id="heroArt"><div class="halo"></div><img class="logo" src="wowo-logo.webp" alt="WOWO, the orange cat meme coin mascot"><div class="badge-card supply-card"><b>1,000,000,000</b><small>Total fixed supply</small></div><div class="badge-card rgb-card"><b>RGB</b><small>Powered by Bitcoin</small></div></div>
 </header>
-
-<div class="stats">
-<div class="stat"><span>Ticker</span><b>$WOWO</b></div>
-<div class="stat"><span>Network</span><b>RGB / Bitcoin</b></div>
-<div class="stat"><span>Supply</span><b>1 Billion</b></div>
-<div class="stat"><span>Status</span><b>Coming Soon</b></div>
 </div>
 
-<section id="about">
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>$WOWO ✦ RGB ON BITCOIN ✦ FIXED SUPPLY ✦ ZERO TAX ✦ COMMUNITY FIRST ✦ STAY CHILL ✦ MAKE MEMES ✦</span><span>$WOWO ✦ RGB ON BITCOIN ✦ FIXED SUPPLY ✦ ZERO TAX ✦ COMMUNITY FIRST ✦ STAY CHILL ✦ MAKE MEMES ✦</span></div></div>
+
+<div class="wrap">
+<div class="stats reveal">
+<div class="stat"><span>Ticker</span><b>$WOWO</b><small>Short. Loud. Unforgettable.</small></div>
+<div class="stat"><span>Total Supply</span><b>1 Billion</b><small>Fixed forever by design.</small></div>
+<div class="stat"><span>Tax</span><b>0%</b><small>No buy tax. No sell tax.</small></div>
+<div class="stat"><span>Network</span><b>RGB</b><small>Built for Bitcoin.</small></div>
+</div>
+
+<section id="about" class="reveal">
 <div class="kicker">Why WOWO</div>
 <h2>Serious technology.<br>Unserious cat.</h2>
-<p class="section-lead">Bitcoin deserves memes with character. WOWO combines the security and culture of Bitcoin with RGB assets, wrapped in an orange cat built to be shared everywhere.</p>
+<p class="section-lead">Most meme coins disappear because nobody remembers them. WOWO starts with a character people instantly recognize, then pairs it with RGB assets and the strongest culture in crypto: Bitcoin.</p>
 <div class="grid">
-<article class="card"><div class="icon">₿</div><h3>Built for Bitcoin</h3><p>WOWO is designed for RGB, bringing expressive digital assets to the Bitcoin ecosystem.</p></article>
-<article class="card"><div class="icon">🐱</div><h3>Made to Be Shared</h3><p>A bold mascot, a short name, and a story simple enough for anyone to remember.</p></article>
-<article class="card"><div class="icon">🤝</div><h3>Community First</h3><p>No empty promises. WOWO grows through memes, participation, and people helping people.</p></article>
+<article class="card"><div class="icon">₿</div><h3>Bitcoin Energy</h3><p>WOWO is designed for RGB, connecting meme culture with the Bitcoin ecosystem instead of chasing every new chain.</p></article>
+<article class="card"><div class="icon">🐱</div><h3>Instantly Recognizable</h3><p>Orange fur, blue cap, dark shades, gold coin. One glance is enough to know exactly who arrived.</p></article>
+<article class="card"><div class="icon">🔥</div><h3>Built for the Timeline</h3><p>Memes, stickers, contests, creators, and community moments designed to travel far beyond one post.</p></article>
+<article class="card"><div class="icon">💎</div><h3>Fixed Supply</h3><p>One billion WOWO. No surprise minting narrative, no complicated supply story.</p></article>
+<article class="card"><div class="icon">⚡</div><h3>Zero Tax</h3><p>Simple token design with no buy or sell tax in the planned model.</p></article>
+<article class="card"><div class="icon">🤝</div><h3>Community First</h3><p>No empty promises. WOWO grows when the community creates, shares, and brings new people in.</p></article>
 </div>
 </section>
 
-<section id="token">
-<div class="split">
+<section id="tokenomics" class="reveal">
+<div class="kicker">Tokenomics</div>
+<h2>Clean numbers.<br>No maze required.</h2>
+<p class="section-lead">The planned distribution keeps the overwhelming majority pointed toward public launch and liquidity, while reserving smaller allocations for community growth and long-term execution.</p>
+<div class="split" style="margin-top:34px">
 <div class="panel">
-<div class="kicker">Token Details</div>
-<h2>Simple by design.</h2>
-<p>WOWO uses the RGB NIA schema for a fixed-supply asset. The official Asset ID will be published here after issuance, so the community can verify the real WOWO before interacting with any token using the same name.</p>
-<div class="actions"><a class="btn primary" href="#faq">How to Verify</a></div>
+<h3 style="font-size:27px;margin:0">Planned Distribution</h3>
+<div class="donut-wrap">
+<div class="donut"><b>1B<small>TOTAL SUPPLY</small></b></div>
+<div class="legend">
+<div><i style="background:var(--orange)"></i>Fair Launch & Liquidity<b>90%</b></div>
+<div><i style="background:var(--blue)"></i>Community & Rewards<b>5%</b></div>
+<div><i style="background:var(--gold)"></i>Marketing<b>3%</b></div>
+<div><i style="background:#a78bfa"></i>Team, Locked & Vested<b>2%</b></div>
 </div>
-<div class="panel">
+</div>
+<p class="note">Final allocation, wallet addresses, locks, and liquidity details will be published transparently before launch.</p>
+</div>
+<div class="panel" id="token">
+<h3 style="font-size:27px;margin:0 0 10px">Official Token Details</h3>
 <div class="rows">
 <div class="row"><span>Name</span><b>WOWO</b></div>
 <div class="row"><span>Ticker</span><b>$WOWO</b></div>
@@ -87,44 +117,86 @@ footer{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;paddin
 <div class="row"><span>Schema</span><b>NIA — Fixed Supply</b></div>
 <div class="row"><span>Total Supply</span><b>1,000,000,000</b></div>
 <div class="row"><span>Precision</span><b>0</b></div>
+<div class="row"><span>Buy / Sell Tax</span><b>0% / 0%</b></div>
 <div class="row"><span>Asset ID</span><b class="soon">Published at Launch</b></div>
 </div>
+<button class="copy" id="copySite" type="button">Copy Official Website</button>
 </div>
 </div>
 </section>
 
-<section id="roadmap">
+<section id="how" class="reveal">
+<div class="kicker">How to Join</div>
+<h2>Ready when the cat drops.</h2>
+<p class="section-lead">WOWO has not launched yet. When issuance is complete, this website will become the single source of truth for the official Asset ID.</p>
+<div class="how">
+<article class="step" data-n="1"><em>1</em><h3>Get an RGB Wallet</h3><p>Prepare a wallet that supports RGB assets on Bitcoin.</p></article>
+<article class="step" data-n="2"><em>2</em><h3>Wait for the Asset ID</h3><p>The verified Asset ID will be published here at launch.</p></article>
+<article class="step" data-n="3"><em>3</em><h3>Verify Before You Act</h3><p>Compare every character. Never trust a copied name or logo alone.</p></article>
+<article class="step" data-n="4"><em>4</em><h3>Join the Community</h3><p>Make memes, share the cat, and help WOWO travel.</p></article>
+</div>
+</section>
+
+<section class="reveal">
+<div class="kicker">The Character</div>
+<h2>One cat. Every timeline.</h2>
+<div class="gallery">
+<article class="tile"><img src="wowo-logo.webp" alt="WOWO mascot"><div><b>The Face</b><p>Calm, confident, and impossible to confuse with anyone else.</p></div></article>
+<article class="tile"><img src="wowo-logo.webp" alt="WOWO gold coin detail" style="object-position:70% 65%"><div><b>The Coin</b><p>A golden W carried like it was always meant to be there.</p></div></article>
+<article class="tile"><img src="wowo-logo.webp" alt="WOWO blue cap detail" style="object-position:50% 15%"><div><b>The Energy</b><p>Cool head. Big community. Zero panic.</p></div></article>
+</div>
+</section>
+
+<section id="roadmap" class="reveal">
 <div class="kicker">Roadmap</div>
 <h2>The cat has a plan.</h2>
 <div class="roadmap">
-<article class="step"><em>1</em><h3>Brand & Website</h3><p>Launch the official WOWO identity, mascot, and public home.</p></article>
-<article class="step"><em>2</em><h3>RGB Issuance</h3><p>Issue WOWO on RGB and publish the verified Asset ID.</p></article>
-<article class="step"><em>3</em><h3>Community Growth</h3><p>Memes, campaigns, creators, and community milestones.</p></article>
-<article class="step"><em>4</em><h3>Ecosystem Expansion</h3><p>Explore integrations and new ways for holders to participate.</p></article>
+<article class="phase"><b>PHASE 01</b><div><h3>Brand, Website & Community</h3><p>Launch the official identity, mascot, website, and first community channels.</p></div><span class="status">IN PROGRESS</span></article>
+<article class="phase"><b>PHASE 02</b><div><h3>RGB Issuance</h3><p>Issue WOWO on RGB and publish the verified Asset ID on this website.</p></div><span class="status next">NEXT</span></article>
+<article class="phase"><b>PHASE 03</b><div><h3>Fair Launch & Liquidity</h3><p>Open public access through the launch route announced by the official channels.</p></div><span class="status next">PLANNED</span></article>
+<article class="phase"><b>PHASE 04</b><div><h3>Meme Engine</h3><p>Contests, sticker packs, creator campaigns, and community rewards.</p></div><span class="status next">PLANNED</span></article>
+<article class="phase"><b>PHASE 05</b><div><h3>Ecosystem Expansion</h3><p>Tracker listings, integrations, collectibles, and new holder experiences.</p></div><span class="status next">PLANNED</span></article>
 </div>
 </section>
 
-<section id="faq">
+<section id="faq" class="reveal">
 <div class="kicker">FAQ</div>
-<h2>Before you ape, read this.</h2>
+<h2>Know before you join.</h2>
 <div class="faq">
-<details><summary>Is WOWO live yet?</summary><p>Not yet. WOWO is preparing for issuance on RGB. The official Asset ID will appear on this website at launch.</p></details>
-<details><summary>Why RGB on Bitcoin?</summary><p>RGB enables digital assets connected to Bitcoin. WOWO is built to bring meme culture into that ecosystem.</p></details>
-<details><summary>How do I avoid fake WOWO tokens?</summary><p>Only trust the Asset ID published on wowocoin.cc.cd. Any token using the WOWO name before the official announcement should be treated as unverified.</p></details>
-<details><summary>Is WOWO an investment?</summary><p>No. WOWO is a meme coin created for entertainment and community participation. It does not promise profit or financial returns.</p></details>
+<details><summary>Is WOWO live yet?</summary><p>Not yet. WOWO is preparing for issuance on RGB. The official Asset ID will be published on wowocoin.cc.cd at launch.</p></details>
+<details><summary>Why build on RGB and Bitcoin?</summary><p>RGB brings digital assets to the Bitcoin ecosystem. WOWO combines that foundation with a meme brand designed for community growth.</p></details>
+<details><summary>What is the total supply?</summary><p>The planned total supply is exactly 1,000,000,000 WOWO using the fixed-supply NIA schema.</p></details>
+<details><summary>Is there a buy or sell tax?</summary><p>The planned model uses 0% buy tax and 0% sell tax.</p></details>
+<details><summary>How do I avoid fake WOWO tokens?</summary><p>Only trust the Asset ID published on this official website. A matching name, ticker, or logo is never enough proof.</p></details>
+<details><summary>Is WOWO an investment?</summary><p>No. WOWO is a meme coin created for entertainment and community participation. It does not promise profit, income, or financial returns.</p></details>
 </div>
 </section>
 
-<section class="final">
+<section class="final reveal">
+<img src="wowo-logo.webp" alt="WOWO mascot">
 <h2>Stay chill. Make memes.<br>Grow together.</h2>
 <p>The orange cat is getting ready for Bitcoin.</p>
 <a class="btn primary" href="#token">Get Ready for $WOWO</a>
 </section>
 
 <footer>
-<div><b>WOWO ($WOWO)</b><br>Official website: wowocoin.cc.cd</div>
-<div>Disclaimer: WOWO is a meme coin for entertainment and community fun, not an investment. Crypto assets are highly risky and may lose all value. Always verify the official Asset ID before interacting with any token using the WOWO name.</div>
+<div><b style="color:#fff">WOWO ($WOWO)</b><br>Official website: wowocoin.cc.cd<br>RGB on Bitcoin</div>
+<div style="max-width:680px">Disclaimer: WOWO is a meme coin for entertainment and community fun, not an investment. Crypto assets are highly risky and may lose all value. Never spend money you cannot afford to lose, and always verify the official Asset ID before interacting with any token using the WOWO name.</div>
 </footer>
 </div>
+
+<script>
+const progress=document.getElementById('progress');
+addEventListener('scroll',()=>{const h=document.documentElement;progress.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const art=document.getElementById('heroArt');
+if(matchMedia('(pointer:fine)').matches){art.addEventListener('mousemove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;art.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg)`});art.addEventListener('mouseleave',()=>art.style.transform='')}
+document.getElementById('copySite').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('https://wowocoin.cc.cd/');e.target.textContent='Official Website Copied ✓'}catch{e.target.textContent='https://wowocoin.cc.cd/'}setTimeout(()=>e.target.textContent='Copy Official Website',2200)});
+const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');let stars=[];
+function resize(){canvas.width=innerWidth;canvas.height=innerHeight;stars=Array.from({length:Math.min(150,innerWidth/9)},()=>({x:Math.random()*canvas.width,y:Math.random()*canvas.height,r:Math.random()*1.7+.3,s:Math.random()*.22+.04,o:Math.random()*.75+.2}))}
+function draw(){ctx.clearRect(0,0,canvas.width,canvas.height);for(const s of stars){ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=`rgba(255,209,102,${s.o})`;ctx.fill();s.y-=s.s;if(s.y<-4){s.y=canvas.height+4;s.x=Math.random()*canvas.width}}requestAnimationFrame(draw)}
+resize();draw();addEventListener('resize',resize);
+</script>
 </body>
 </html>
