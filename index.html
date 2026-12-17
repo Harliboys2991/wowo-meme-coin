@@ -3,34 +3,128 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>WOWO ($WOWO) — Meme Coin on RGB</title>
-<meta name="description" content="WOWO is a chill orange-cat meme coin on RGB bringing Indonesian community fun, memes, and good vibes to Bitcoin.">
+<title>WOWO ($WOWO) — The Orange Cat of Bitcoin</title>
+<meta name="description" content="WOWO is an orange-cat meme coin built for RGB on Bitcoin: fixed supply, community first, and made for memes.">
+<meta property="og:title" content="WOWO ($WOWO)">
+<meta property="og:description" content="The orange cat is coming to RGB on Bitcoin. Fixed supply. Community first. Memes forever.">
+<meta property="og:image" content="https://wowocoin.cc.cd/wowo-logo.webp">
+<meta property="og:url" content="https://wowocoin.cc.cd/">
+<link rel="icon" href="wowo-logo.webp">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at top,#173a7a,#07142f 55%,#030817);color:#fff}
-.wrap{max-width:1080px;margin:auto;padding:48px 20px}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}.badge{display:inline-block;padding:8px 14px;border:1px solid #ffb340;border-radius:999px;color:#ffd27a;font-weight:700}
-h1{font-size:clamp(56px,10vw,112px);line-height:.9;margin:18px 0 8px;color:#ff9f1c;text-shadow:0 6px 0 #7a2d00}.tag{font-size:clamp(22px,4vw,36px);font-weight:800;color:#7dd3fc}.lead{font-size:20px;line-height:1.6;color:#dbeafe}.logo{width:100%;border-radius:32px;box-shadow:0 24px 70px #0009}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:36px}.card{background:#ffffff14;border:1px solid #ffffff2b;border-radius:22px;padding:22px}.card b{color:#ffd27a}.card p{color:#dbeafe;line-height:1.55}
-.section{margin-top:44px;background:#ffffff10;border:1px solid #ffffff24;border-radius:28px;padding:28px}.section p{color:#dbeafe;line-height:1.7;font-size:18px}.status{font-size:22px;font-weight:900;color:#86efac}.small{color:#a8b7d9;font-size:14px;line-height:1.6;margin-top:34px}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.wrap{padding-top:28px}}
+:root{--orange:#ff9f1c;--gold:#ffd166;--blue:#38bdf8;--ink:#06142e;--muted:#bfd3f2;--line:#ffffff24;--card:#ffffff10}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff;background:radial-gradient(circle at 15% 0,#1d4ed8 0,transparent 34%),radial-gradient(circle at 90% 12%,#7c2d12 0,transparent 30%),linear-gradient(180deg,#07142f,#030817 58%,#02040d);overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:950;letter-spacing:.12em}.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.links{display:flex;gap:26px;color:var(--muted);font-weight:700}.links a:hover{color:#fff}.nav-cta{padding:11px 18px;border-radius:999px;background:var(--orange);color:#201000;font-weight:900}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;padding:58px 0 76px}.eyebrow{display:inline-flex;gap:9px;align-items:center;padding:9px 15px;border:1px solid #ffb34088;border-radius:999px;background:#ff9f1c18;color:#ffd27a;font-weight:850;letter-spacing:.08em;font-size:13px}.dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 18px #4ade80}
+h1{font-size:clamp(76px,11vw,138px);line-height:.86;margin:24px 0 12px;color:var(--orange);text-shadow:0 7px 0 #7a2d00,0 24px 55px #0009;letter-spacing:-.04em}.tagline{font-size:clamp(28px,4.4vw,48px);font-weight:950;line-height:1.05;color:#e0f2fe}.tagline span{color:var(--blue)}
+.lead{max-width:640px;color:var(--muted);font-size:20px;line-height:1.7}.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}.btn{padding:15px 23px;border-radius:999px;font-weight:950}.primary{background:linear-gradient(135deg,var(--gold),var(--orange));color:#241100;box-shadow:0 14px 36px #ff9f1c45}.secondary{border:1px solid var(--line);background:#ffffff0d;color:#fff}
+.proof{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;color:#dbeafe;font-weight:750}.proof span{padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:#ffffff0a}
+.logo-wrap{position:relative}.logo{width:100%;display:block;border-radius:38px;box-shadow:0 34px 90px #000b;border:1px solid #ffffff30}.float{position:absolute;left:-24px;bottom:28px;padding:16px 20px;border-radius:20px;background:#07142fe8;border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:0 20px 50px #0008}.float b{display:block;color:var(--gold);font-size:24px}.float small{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 76px}.stat,.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;backdrop-filter:blur(12px)}.stat b{display:block;font-size:28px;color:#fff}.stat span,.card p{color:var(--muted);line-height:1.6}.stat span{font-size:14px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+section{padding:34px 0}.kicker{color:var(--gold);font-weight:950;letter-spacing:.14em;text-transform:uppercase;font-size:13px}h2{font-size:clamp(36px,5vw,58px);line-height:1.05;margin:12px 0 16px}.section-lead{max-width:760px;color:var(--muted);font-size:19px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.icon{font-size:34px}.card h3{font-size:22px;margin:14px 0 8px}.card p{margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}.panel{background:linear-gradient(145deg,#ffffff14,#ffffff07);border:1px solid var(--line);border-radius:30px;padding:32px}.panel p{color:var(--muted);line-height:1.75;font-size:18px}.rows{display:grid;gap:0;margin-top:20px}.row{display:flex;justify-content:space-between;gap:24px;padding:16px 0;border-bottom:1px solid var(--line)}.row span{color:var(--muted)}.row b{text-align:right}.soon{color:#86efac}
+.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}.step{position:relative;padding:26px;border-radius:24px;background:#ffffff0d;border:1px solid var(--line)}.step em{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--orange);color:#241100;font-weight:950;font-style:normal}.step h3{margin:18px 0 8px}.step p{color:var(--muted);line-height:1.6;margin:0}
+.faq{display:grid;gap:14px;margin-top:28px}details{background:#ffffff0d;border:1px solid var(--line);border-radius:20px;padding:20px 24px}summary{cursor:pointer;font-weight:900;font-size:18px}details p{color:var(--muted);line-height:1.7}
+.final{text-align:center;margin:70px 0 30px;padding:58px 28px;border-radius:36px;background:radial-gradient(circle at top,#ff9f1c33,transparent 55%),#ffffff0d;border:1px solid #ffb34055}.final h2{margin-top:0}.final p{color:var(--muted);font-size:19px}
+footer{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:28px 0 42px;color:#8fa8cc;border-top:1px solid var(--line);font-size:14px;line-height:1.6}
+@media(max-width:860px){.links{display:none}.hero,.split{grid-template-columns:1fr}.stats,.grid,.roadmap{grid-template-columns:1fr 1fr}.hero{padding-top:34px}.float{left:16px}}
+@media(max-width:560px){.stats,.grid,.roadmap{grid-template-columns:1fr}.wrap{width:calc(100% - 28px)}nav{padding:16px 0}.nav-cta{display:none}.lead{font-size:18px}}
 </style>
 </head>
-<body><main class="wrap">
-<section class="hero"><div>
-<span class="badge">MEME COIN ON RGB • BITCOIN</span>
-<h1>WOWO</h1><div class="tag">WOWO datang, market senang!</div>
-<p class="lead">WOWO is a chill orange-cat meme coin on RGB bringing Indonesian community fun, memes, and good vibes to Bitcoin.</p>
-<p class="status">Launch on RGB coming soon</p>
-</div><img class="logo" src="wowo-logo.webp" alt="WOWO orange cat meme coin logo"></section>
-<section class="grid">
-<div class="card"><b>Ticker</b><p>$WOWO</p></div>
-<div class="card"><b>Network</b><p>RGB on Bitcoin</p></div>
-<div class="card"><b>Schema</b><p>NIA — fixed supply</p></div>
-<div class="card"><b>Total Supply</b><p>1,000,000,000 WOWO</p></div>
-<div class="card"><b>Precision</b><p>0</p></div>
-<div class="card"><b>Asset ID</b><p>Coming soon</p></div>
+<body>
+<div class="wrap">
+<nav>
+<a class="brand" href="#"><img src="wowo-logo.webp" alt="WOWO logo">WOWO</a>
+<div class="links"><a href="#about">About</a><a href="#token">Token</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div>
+<a class="nav-cta" href="#token">View Token</a>
+</nav>
+
+<header class="hero">
+<div>
+<span class="eyebrow"><i class="dot"></i> RGB ON BITCOIN • LAUNCHING SOON</span>
+<h1>WOWO</h1>
+<div class="tagline">The orange cat is coming to <span>Bitcoin.</span></div>
+<p class="lead">WOWO is a community-first meme coin built for RGB on Bitcoin. Fixed supply, a character everyone can recognize, and one simple mission: make Bitcoin culture more fun.</p>
+<div class="actions"><a class="btn primary" href="#token">Explore $WOWO</a><a class="btn secondary" href="#roadmap">See the Roadmap</a></div>
+<div class="proof"><span>✓ Fixed Supply</span><span>✓ RGB Native</span><span>✓ Community First</span></div>
+</div>
+<div class="logo-wrap"><img class="logo" src="wowo-logo.webp" alt="WOWO, the orange cat meme coin mascot"><div class="float"><b>1,000,000,000</b><small>Total fixed supply</small></div></div>
+</header>
+
+<div class="stats">
+<div class="stat"><span>Ticker</span><b>$WOWO</b></div>
+<div class="stat"><span>Network</span><b>RGB / Bitcoin</b></div>
+<div class="stat"><span>Supply</span><b>1 Billion</b></div>
+<div class="stat"><span>Status</span><b>Coming Soon</b></div>
+</div>
+
+<section id="about">
+<div class="kicker">Why WOWO</div>
+<h2>Serious technology.<br>Unserious cat.</h2>
+<p class="section-lead">Bitcoin deserves memes with character. WOWO combines the security and culture of Bitcoin with RGB assets, wrapped in an orange cat built to be shared everywhere.</p>
+<div class="grid">
+<article class="card"><div class="icon">₿</div><h3>Built for Bitcoin</h3><p>WOWO is designed for RGB, bringing expressive digital assets to the Bitcoin ecosystem.</p></article>
+<article class="card"><div class="icon">🐱</div><h3>Made to Be Shared</h3><p>A bold mascot, a short name, and a story simple enough for anyone to remember.</p></article>
+<article class="card"><div class="icon">🤝</div><h3>Community First</h3><p>No empty promises. WOWO grows through memes, participation, and people helping people.</p></article>
+</div>
 </section>
-<section class="section"><h2>Our Story</h2>
-<p>WOWO is an original orange-cat character created for fun, memes, and community on Bitcoin through RGB. Our culture is simple: stay chill, help each other, create memes, and grow together without empty promises.</p>
-<p>Stay chill. Make memes. Grow together.</p></section>
-<p class="small">Disclaimer: WOWO is a meme coin created for entertainment and community fun. It is not an investment and does not promise profit. Crypto assets are highly risky and may lose all value. Always verify the official Asset ID before interacting with any token using the WOWO name.</p>
-</main></body></html>
+
+<section id="token">
+<div class="split">
+<div class="panel">
+<div class="kicker">Token Details</div>
+<h2>Simple by design.</h2>
+<p>WOWO uses the RGB NIA schema for a fixed-supply asset. The official Asset ID will be published here after issuance, so the community can verify the real WOWO before interacting with any token using the same name.</p>
+<div class="actions"><a class="btn primary" href="#faq">How to Verify</a></div>
+</div>
+<div class="panel">
+<div class="rows">
+<div class="row"><span>Name</span><b>WOWO</b></div>
+<div class="row"><span>Ticker</span><b>$WOWO</b></div>
+<div class="row"><span>Network</span><b>RGB on Bitcoin</b></div>
+<div class="row"><span>Schema</span><b>NIA — Fixed Supply</b></div>
+<div class="row"><span>Total Supply</span><b>1,000,000,000</b></div>
+<div class="row"><span>Precision</span><b>0</b></div>
+<div class="row"><span>Asset ID</span><b class="soon">Published at Launch</b></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="roadmap">
+<div class="kicker">Roadmap</div>
+<h2>The cat has a plan.</h2>
+<div class="roadmap">
+<article class="step"><em>1</em><h3>Brand & Website</h3><p>Launch the official WOWO identity, mascot, and public home.</p></article>
+<article class="step"><em>2</em><h3>RGB Issuance</h3><p>Issue WOWO on RGB and publish the verified Asset ID.</p></article>
+<article class="step"><em>3</em><h3>Community Growth</h3><p>Memes, campaigns, creators, and community milestones.</p></article>
+<article class="step"><em>4</em><h3>Ecosystem Expansion</h3><p>Explore integrations and new ways for holders to participate.</p></article>
+</div>
+</section>
+
+<section id="faq">
+<div class="kicker">FAQ</div>
+<h2>Before you ape, read this.</h2>
+<div class="faq">
+<details><summary>Is WOWO live yet?</summary><p>Not yet. WOWO is preparing for issuance on RGB. The official Asset ID will appear on this website at launch.</p></details>
+<details><summary>Why RGB on Bitcoin?</summary><p>RGB enables digital assets connected to Bitcoin. WOWO is built to bring meme culture into that ecosystem.</p></details>
+<details><summary>How do I avoid fake WOWO tokens?</summary><p>Only trust the Asset ID published on wowocoin.cc.cd. Any token using the WOWO name before the official announcement should be treated as unverified.</p></details>
+<details><summary>Is WOWO an investment?</summary><p>No. WOWO is a meme coin created for entertainment and community participation. It does not promise profit or financial returns.</p></details>
+</div>
+</section>
+
+<section class="final">
+<h2>Stay chill. Make memes.<br>Grow together.</h2>
+<p>The orange cat is getting ready for Bitcoin.</p>
+<a class="btn primary" href="#token">Get Ready for $WOWO</a>
+</section>
+
+<footer>
+<div><b>WOWO ($WOWO)</b><br>Official website: wowocoin.cc.cd</div>
+<div>Disclaimer: WOWO is a meme coin for entertainment and community fun, not an investment. Crypto assets are highly risky and may lose all value. Always verify the official Asset ID before interacting with any token using the WOWO name.</div>
+</footer>
+</div>
+</body>
+</html>
